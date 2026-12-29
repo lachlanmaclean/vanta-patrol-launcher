@@ -3,41 +3,76 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Vanta Patrol · Co-op rescue shooter</title>
-<meta name="description" content="A casual co-op military shooter. One squad, one hostage, and a Game Master running the enemy live.">
+<title>Vanta Patrol · No plan survives a thinking enemy</title>
+<meta name="description" content="Co-op military rescue shooter. Your squad goes in for the hostage. Another player commands the enemy.">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="hero">
-  <div class="wrap">
-    <p class="kicker">Co-op rescue shooter · In development</p>
-    <h1>Vanta<br>Patrol</h1>
-    <p class="lead">Fly in. Find the hostage. Get everyone out before the Game Master stops you.</p>
-    <a class="enlist" data-enlist href="https://github.com/lachlanmaclean/vanta-patrol-launcher/releases/latest/download/VantaPatrolSetup.exe">Enlist Now</a>
-    <p class="small">Downloads the launcher for Windows. The game itself isn't released yet.</p>
+<div class="top"><div class="wrap"><span class="brand">Vanta Patrol</span>
+<nav><a href="#mission">Mission</a><a href="#squad">Squad</a><a href="#enemy">Enemy</a><a href="#planning">Planning</a><a href="#vehicles">Vehicles</a></nav></div></div>
+<header class="hero"><div class="wrap">
+  <p class="tag">Co-op military rescue · In development</p>
+  <h1>No plan survives a thinking enemy.</h1>
+  <p class="lead">Your squad flies in to bring a hostage home. The enemy is commanded by a real player, and that player is watching.</p>
+  <a class="enlist" data-enlist href="https://github.com/lachlanmaclean/vanta-patrol-launcher/releases/latest/download/VantaPatrolSetup.exe">Enlist Now</a>
+  <p class="small">Downloads the launcher for Windows. The game itself isn't released yet.</p>
+</div></header>
+
+<div class="strip"><ul class="wrap">
+  <li><b>1 to 4</b>in the squad</li><li><b>1</b>enemy commander</li><li><b>1 km²</b>of hills, water and buildings</li><li><b>One way out</b>the extraction helicopter</li>
+</ul></div>
+
+<main>
+<section class="block wrap" id="mission">
+  <p class="tag">01 · The mission</p><h2>Get in. Get them.<br>Get out.</h2>
+  <p class="intro">Read the briefing, study the map and agree a plan before the rotors spin up. After touchdown it is yours to carry out.</p>
+  <div class="three">
+    <div><figure><img src="assets/insert.jpg" alt="A soldier looking out of the helicopter over wooded hills" loading="lazy"></figure><h3><span class="step">A</span> Insert</h3><p>Ride the helicopter to the landing zone, then gear up at camp.</p></div>
+    <div><figure><img src="assets/locate.jpg" alt="A soldier reaching the hostage inside a cabin" loading="lazy"></figure><h3><span class="step">B</span> Locate</h3><p>Search the buildings, free the hostage and keep them alive. Watch your fire around civilians.</p></div>
+    <div><figure><img src="assets/extract.jpg" alt="The squad and hostage waiting as the extraction helicopter comes in" loading="lazy"></figure><h3><span class="step">C</span> Extract</h3><p>Call the helicopter, hold the landing zone and get everyone aboard.</p></div>
   </div>
-</header>
+</section>
 
-<main class="wrap">
-  <section class="cards">
-    <article><h2>The squad</h2><p>One to six players fly in, gear up at camp, track down the hostage and bring them home.</p></article>
-    <article><h2>The Game Master</h2><p>One more player builds the mission and runs the enemy live, so no two nights play the same.</p></article>
-    <article><h2>Plan, then shoot</h2><p>Loadout, vehicle, route and time of day matter. Easy to learn, with a little skill in the shooting.</p></article>
-  </section>
+<section class="block wrap" id="squad">
+  <p class="tag">02 · The squad</p><h2>Move as one.</h2>
+  <p class="intro">You carry what you chose at camp, and the squad shares its respawns. A careless push costs everyone.</p>
+  <div class="two"><figure><img src="assets/firefight.jpg" alt="Squad soldiers firing from behind sandbags" loading="lazy"></figure><figure><img src="assets/squad.jpg" alt="Four squad soldiers moving through long grass" loading="lazy"></figure></div>
+  <ul class="kit"><li><b>Weapons that need aim</b><span>Bullets drop over distance. Zero your optic and lead the shot.</span></li><li><b>Suppressors</b><span>Screw one on to stay quiet. A loud shot brings them looking.</span></li><li><b>Night operations</b><span>Nights are properly dark. Night vision helps, up close you still have to tell who is who.</span></li><li><b>Field aid</b><span>Revive a downed teammate, patch yourself up and drop ammo for the others.</span></li><li><b>Your mobile</b><span>A map with the squad on it, messages and the extraction call. It never shows the enemy.</span></li><li><b>Friendly fire</b><span>It is on. Check your target.</span></li></ul>
+  <p class="quote">Slow is smooth. Loud is short.</p>
+</section>
 
-  <section class="join">
-    <h2>Ready up</h2>
-    <ol>
-      <li>Press <b>Enlist Now</b> and run the file you get.</li>
-      <li>If Windows warns you, the launcher isn't signed yet. Choose <b>More info</b>, then <b>Run anyway</b>, only if you downloaded it from this page.</li>
-      <li>When the first game build is out, the launcher downloads it and keeps it up to date.</li>
-    </ol>
-    <a class="enlist" data-enlist href="https://github.com/lachlanmaclean/vanta-patrol-launcher/releases/latest/download/VantaPatrolSetup.exe">Enlist Now</a>
-  </section>
+<section class="enemy" id="enemy"><div class="wrap">
+  <p class="tag">03 · The enemy commander</p><h2>Someone is<br>hunting you.</h2>
+  <p class="intro">One player runs the whole enemy side from above, while the mission is live. They see you move, and they answer.</p>
+  <figure class="wide"><img src="assets/editor.jpg" alt="The commander's view with a patrol route drawn around a farmhouse" loading="lazy"></figure>
+  <div class="two"><figure><img src="assets/strike.jpg" alt="An air strike landing between a barn and a farmhouse" loading="lazy"></figure><figure><img src="assets/patrol.jpg" alt="Three armed enemy soldiers outside a farmhouse" loading="lazy"></figure></div>
+  <ul class="kit"><li><b>Reinforcements</b><span>Fresh patrols and garrisons, placed anywhere, at any time.</span></li><li><b>Fire support</b><span>Artillery, air strikes, smoke and flares.</span></li><li><b>Traps</b><span>Land mines, roadside bombs and manned gun positions.</span></li><li><b>Direct control</b><span>Step into any enemy soldier and take the shot personally.</span></li><li><b>Ambushes</b><span>Set patrol routes, hold positions or send them hunting.</span></li><li><b>Trip wires for the plan</b><span>Rules that fire on their own, such as a wave arriving when you cross a line.</span></li></ul>
+</div></section>
+
+<section class="block wrap" id="planning">
+  <p class="tag">04 · Mission planning</p><h2>Every operation<br>is different.</h2>
+  <p class="intro">The commander builds the mission days ahead: buildings, camp, patrols, hostage and landing zone. Chain stages together and the squad only learns the next one when it gets there.</p>
+  <div class="three"><figure><img src="assets/map.jpg" alt="The in-game mobile showing a grid map of the valley" loading="lazy"></figure><figure><img src="assets/storm.jpg" alt="Rain falling on the farmhouse" loading="lazy"></figure><figure><img src="assets/night.jpg" alt="The farm seen through night vision" loading="lazy"></figure></div>
+  <ul class="kit"><li><b>Objectives</b><span>Rescue, destroy, clear, defend and recover intel.</span></li><li><b>Time of day</b><span>Go at noon, at dusk or in the dead of night.</span></li><li><b>Weather</b><span>Clear, overcast, rain, fog or storm, and it can turn mid-mission.</span></li></ul>
+</section>
+
+<section class="block wrap" id="vehicles">
+  <p class="tag">05 · Vehicles and air</p><h2>Ride in loud,<br>or walk in quiet.</h2>
+  <p class="intro">Take the buggy, the 4x4 or the truck. If the commander leaves a helicopter on the ground, someone had better know how to fly it.</p>
+  <div class="two"><figure><img src="assets/buggy.jpg" alt="An open buggy with soldiers aboard crossing a field" loading="lazy"></figure><figure><img src="assets/door.jpg" alt="Soldiers firing from the open door of a helicopter" loading="lazy"></figure></div>
+  <ul class="kit"><li><b>Crew up</b><span>Drive and ride together, and fire from the helicopter's open doors.</span></li><li><b>Take theirs</b><span>An enemy vehicle with an empty seat at the wheel is yours to drive.</span></li><li><b>Fly</b><span>Lift the hostage back to the landing zone yourself.</span></li></ul>
+</section>
+
+<section class="join"><div class="wrap">
+  <p class="tag">Report for duty</p><h2>Ready up.</h2>
+  <ol><li>Press <b>Enlist Now</b> and run the file you get.</li>
+  <li>If Windows warns you, the launcher isn't signed yet. Choose <b>More info</b>, then <b>Run anyway</b>, only if you downloaded it from this page.</li>
+  <li>When the first game build is out, the launcher downloads it and keeps it up to date.</li></ol>
+  <a class="enlist" data-enlist href="https://github.com/lachlanmaclean/vanta-patrol-launcher/releases/latest/download/VantaPatrolSetup.exe">Enlist Now</a>
+</div></section>
 </main>
-
-<footer class="wrap">Vanta Patrol is a working title. Artwork is not gameplay footage.</footer>
+<footer class="wrap">Vanta Patrol is a working title. Pictures are from the game in development and may change.</footer>
 <script src="enlist.js?v=2"></script>
 </body>
 </html>
